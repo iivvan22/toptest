@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\meme-man\\Documents\\toptest-dev\\tests\\TopTestApi.Tests\\TopTestApi.Tests.csproj": {}
+    "C:\\Users\\meme-man\\Documents\\toptest\\tests\\TopTestApi.Tests\\TopTestApi.Tests.csproj": {}
   },
   "projects": {
-    "C:\\Users\\meme-man\\Documents\\toptest-dev\\backend\\ToptestApi\\TopTestApi.csproj": {
+    "C:\\Users\\meme-man\\Documents\\toptest\\backend\\TopTestApi\\TopTestApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\meme-man\\Documents\\toptest-dev\\backend\\ToptestApi\\TopTestApi.csproj",
+        "projectUniqueName": "C:\\Users\\meme-man\\Documents\\toptest\\backend\\TopTestApi\\TopTestApi.csproj",
         "projectName": "TopTestApi",
-        "projectPath": "C:\\Users\\meme-man\\Documents\\toptest-dev\\backend\\ToptestApi\\TopTestApi.csproj",
+        "projectPath": "C:\\Users\\meme-man\\Documents\\toptest\\backend\\TopTestApi\\TopTestApi.csproj",
         "packagesPath": "C:\\Users\\meme-man\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\meme-man\\Documents\\toptest-dev\\backend\\ToptestApi\\obj\\",
+        "outputPath": "C:\\Users\\meme-man\\Documents\\toptest\\backend\\TopTestApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\meme-man\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -48,6 +48,10 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "dependencies": {
+            "Npgsql": {
+              "target": "Package",
+              "version": "[11.0.0, )"
+            },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
               "version": "[7.2.0, )"
@@ -490,14 +494,14 @@
         }
       }
     },
-    "C:\\Users\\meme-man\\Documents\\toptest-dev\\tests\\TopTestApi.Tests\\TopTestApi.Tests.csproj": {
+    "C:\\Users\\meme-man\\Documents\\toptest\\tests\\TopTestApi.Tests\\TopTestApi.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\meme-man\\Documents\\toptest-dev\\tests\\TopTestApi.Tests\\TopTestApi.Tests.csproj",
+        "projectUniqueName": "C:\\Users\\meme-man\\Documents\\toptest\\tests\\TopTestApi.Tests\\TopTestApi.Tests.csproj",
         "projectName": "TopTestApi.Tests",
-        "projectPath": "C:\\Users\\meme-man\\Documents\\toptest-dev\\tests\\TopTestApi.Tests\\TopTestApi.Tests.csproj",
+        "projectPath": "C:\\Users\\meme-man\\Documents\\toptest\\tests\\TopTestApi.Tests\\TopTestApi.Tests.csproj",
         "packagesPath": "C:\\Users\\meme-man\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\meme-man\\Documents\\toptest-dev\\tests\\TopTestApi.Tests\\obj\\",
+        "outputPath": "C:\\Users\\meme-man\\Documents\\toptest\\tests\\TopTestApi.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\meme-man\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -515,8 +519,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\meme-man\\Documents\\toptest-dev\\backend\\ToptestApi\\TopTestApi.csproj": {
-                "projectPath": "C:\\Users\\meme-man\\Documents\\toptest-dev\\backend\\ToptestApi\\TopTestApi.csproj"
+              "C:\\Users\\meme-man\\Documents\\toptest\\backend\\TopTestApi\\TopTestApi.csproj": {
+                "projectPath": "C:\\Users\\meme-man\\Documents\\toptest\\backend\\TopTestApi\\TopTestApi.csproj"
               }
             }
           }

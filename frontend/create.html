@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TopTest — Create NewPost</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <form id="createPostForm" class="split-layout" novalidate>
+    <!-- Левая голубая панель -->
+    <div class="left-sidebar">
+      <div style="text-align: center; font-size: 20px; font-weight: 500;">Create NewPost</div>
+
+      <div>
+        <input type="text" id="postTitle" class="sidebar-title-box" placeholder="Post name">
+        <div id="titleError" class="error-text"></div>
+      </div>
+
+      <div class="sidebar-white-box">
+        <textarea id="postDescription" class="sidebar-textarea" rows="3" placeholder="Post description"></textarea>
+        <div id="descError" class="error-text"></div>
+
+        <hr style="border: 0; border-top: 1px solid #eee;">
+
+        <textarea id="postContent" class="sidebar-textarea" style="flex-grow: 1;" placeholder="Post content"></textarea>
+        <div id="contentError" class="error-text"></div>
+      </div>
+
+      <button type="submit" class="btn-green" style="width: 100%; padding: 10px;">Save</button>
+      <div id="saveError" class="error-text"></div>
+    </div>
+
+    <!-- Правая область -->
+    <div class="right-content">
+      <div class="top-actions">
+        <a href="blog.html" class="btn-purple">All post</a>
+        <div>
+          <label for="postImageInput" class="btn-orange">Load image</label>
+          <input type="file" id="postImageInput" accept=".png, .jpg, .jpeg" hidden>
+        </div>
+      </div>
+
+      <div id="dropZone" class="image-stage">
+        <span id="imagePlaceholderText">Image (или перетащите файл сюда)</span>
+      </div>
+      <div id="imageError" class="error-text"></div>
+    </div>
+  </form>
+
+  <script src="js/api.js"></script>
+  <script src="js/posts.js"></script>
+</body>
+</html>
+

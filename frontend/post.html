@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TopTest — Post</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="split-layout">
+    <!-- Левая голубая панель -->
+    <div class="left-sidebar">
+      <div id="viewPostTitle" class="sidebar-title-box">Post name</div>
+      <div id="viewPostDate" style="text-align: center; font-size: 13px; color: #222;"></div>
+
+      <div class="sidebar-white-box" style="text-align: center; overflow-y: auto;">
+        <p id="viewPostDesc" style="font-weight: 600;"></p>
+        <p id="viewPostContent" style="white-space: pre-wrap; margin-top: 8px;"></p>
+      </div>
+    </div>
+
+    <!-- Правая область -->
+    <div class="right-content">
+      <div class="top-actions" style="justify-content: flex-start;">
+        <a href="create.html" class="btn-purple">Create post</a>
+        <a href="blog.html" class="btn-purple">All post</a>
+      </div>
+
+      <div id="viewImageStage" class="image-stage">
+        <span>Image</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/posts.js"></script>
+</body>
+</html>
+

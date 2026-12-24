@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TopTest — Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="auth-center-container">
+    <div class="logo">
+      <span>TOP</span><span>TEST</span>
+      <span>THE</span><span>POST</span>
+    </div>
+
+    <form id="loginForm" class="auth-form-box" novalidate>
+      <div class="field-group">
+        <input type="text" id="loginUsername" class="input-yellow" placeholder="Login">
+        <div id="loginUsernameError" class="error-text"></div>
+      </div>
+
+      <div class="field-group">
+        <input type="password" id="loginPassword" class="input-yellow" placeholder="Password">
+        <div id="loginPasswordError" class="error-text"></div>
+      </div>
+
+      <button type="submit" class="btn-green">Login</button>
+      <div id="loginGlobalError" class="error-text" style="margin-top: 10px;"></div>
+    </form>
+
+    <a href="registration.html" class="auth-link">Регистрация</a>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TopTest — Registration</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="reg-container">
+    <div class="logo">
+      <span>TOP</span><span>TEST</span>
+      <span>THE</span><span>POST</span>
+    </div>
+
+    <form id="regForm" novalidate style="width: 100%; display: flex; flex-direction: column; align-items: center;">
+      <div class="reg-grid">
+        <!-- Левая колонка: Аватар -->
+        <div style="text-align: center;">
+          <label for="regImage" class="avatar-circle" id="avatarPreview">
+            <span>image</span>
+          </label>
+          <input type="file" id="regImage" accept="image/png, image/jpeg, image/jpg" hidden>
+          <div id="regImageError" class="error-text"></div>
+        </div>
+
+        <!-- Центральная колонка -->
+        <div>
+          <div class="field-group required-star">
+            <input type="text" id="regUsername" class="input-yellow" placeholder="User name">
+            <div id="regUsernameError" class="error-text"></div>
+          </div>
+
+          <div class="field-group required-star">
+            <input type="tel" id="regPhone" class="input-yellow" placeholder="Phone (+79991234567)">
+            <div id="regPhoneError" class="error-text"></div>
+          </div>
+
+          <div class="field-group required-star">
+            <input type="password" id="regPassword" class="input-yellow" placeholder="Password">
+            <div id="regPasswordError" class="error-text"></div>
+          </div>
+
+          <div class="field-group required-star">
+            <input type="password" id="regPasswordConfirm" class="input-yellow" placeholder="Password again">
+            <div id="regPasswordConfirmError" class="error-text"></div>
+          </div>
+        </div>
+
+        <!-- Правая колонка -->
+        <div>
+          <div class="field-group required-star">
+            <input type="text" id="regFirstName" class="input-yellow" placeholder="First name">
+            <div id="regFirstNameError" class="error-text"></div>
+          </div>
+
+          <div class="field-group required-star">
+            <input type="text" id="regLastName" class="input-yellow" placeholder="Last name">
+            <div id="regLastNameError" class="error-text"></div>
+          </div>
+
+          <div class="field-group required-star">
+            <input type="date" id="regBirthDay" class="input-yellow" title="Birth day">
+            <div id="regBirthDayError" class="error-text"></div>
+          </div>
+        </div>
+      </div>
+
+      <button type="submit" class="btn-green">Registr</button>
+      <div id="regGlobalError" class="error-text" style="margin-top: 10px;"></div>
+    </form>
+
+    <a href="index.html" class="auth-link">Уже есть аккаунт? Войти</a>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
+
